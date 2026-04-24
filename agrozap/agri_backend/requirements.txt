@@ -1,0 +1,14 @@
+django>=5.1.0
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+requests
+ollama
+python-dotenv
+torch
+torchvision
+opencv-python
+numpy
+albumentations
+timm
+pandas
